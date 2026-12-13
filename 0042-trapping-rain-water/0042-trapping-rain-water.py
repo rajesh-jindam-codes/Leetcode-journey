@@ -1,9 +1,5 @@
-class Solution(object):
-    def trap(self, height):
-        """
-        :type height: List[int]
-        :rtype: int
-        """
+class Solution:
+    def trap(self, height: list[int]) -> int:
         left=0
         right=len(height)-1
         leftMax=0
@@ -21,6 +17,5 @@ class Solution(object):
                     rightMax=height[right]
                 else:
                     water+=rightMax-height[right]
-        
                 right-=1
         return water
