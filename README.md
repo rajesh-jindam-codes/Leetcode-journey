@@ -43,6 +43,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0133-clone-graph](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0133-clone-graph) |
 | [0146-lru-cache](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0146-lru-cache) |
+| [0242-valid-anagram](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1122-relative-sort-array](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/1122-relative-sort-array) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -52,6 +53,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0014-longest-common-prefix) |
 | [0079-word-search](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0079-word-search) |
+| [0242-valid-anagram](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0242-valid-anagram) |
 | [0516-longest-palindromic-subsequence](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0583-delete-operation-for-two-strings) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -81,6 +83,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0905-sort-array-by-parity) |
 | [1122-relative-sort-array](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/1122-relative-sort-array) |
