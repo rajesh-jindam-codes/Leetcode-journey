@@ -26,6 +26,7 @@
 | [0152-maximum-product-subarray](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0152-maximum-product-subarray) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0706-design-hashmap](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0706-design-hashmap) |
 | [0905-sort-array-by-parity](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0905-sort-array-by-parity) |
 | [1122-relative-sort-array](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/1122-relative-sort-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -45,6 +46,7 @@
 | [0146-lru-cache](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0146-lru-cache) |
 | [0242-valid-anagram](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0706-design-hashmap](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0706-design-hashmap) |
 | [1122-relative-sort-array](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/1122-relative-sort-array) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3731-find-missing-elements](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/3731-find-missing-elements) |
@@ -175,10 +177,12 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0146-lru-cache) |
+| [0706-design-hashmap](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0706-design-hashmap) |
 ## Design
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0146-lru-cache) |
+| [0706-design-hashmap](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0706-design-hashmap) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -231,4 +235,8 @@
 |  |
 | ------- |
 | [0501-find-mode-in-binary-search-tree](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0501-find-mode-in-binary-search-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/rajesh-jindam-codes/Leetcode-journey/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
